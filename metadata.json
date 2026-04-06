@@ -1,0 +1,5 @@
+{
+  "name": "Smart Attendance System",
+  "description": "A facial recognition-based attendance management system for educational institutions featuring role-based access and automated reporting.",
+  "requestFramePermissions": ["camera"]
+}
